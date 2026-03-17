@@ -1,2 +1,9 @@
-# awesomes
-Awesome list of valuable resources and people to follow, curated by me ™ 
+Awesome list of valuable resources and people to follow:
+
+# People
+
+# Books
+
+# Other resources
+
+
